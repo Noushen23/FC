@@ -1,0 +1,89 @@
+@media (max-width: 900px) {
+  .hero,
+  .cards-grid,
+  .futures-grid,
+  .memory-wall,
+  .dream-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar,
+  .music-bar {
+    position: static;
+    align-items: flex-start;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .experience {
+    width: min(100vw - 20px, 1120px);
+    padding-top: 76px;
+  }
+
+  .hero-visual,
+    gap: 18px;
+  .future-card,
+  .letter,
+  .surprise-area,
+  .final-copy,
+  .hero-copy,
+  .section-heading,
+  .letter-frame {
+    max-width: 100%;
+  }
+  .topbar,
+  .music-bar {
+    padding: 18px;
+    border-radius: 20px;
+  }
+    padding: 26px;
+
+  .cta-row,
+  .status-cluster,
+  .music-controls {
+    width: 100%;
+  .chapter-transition__title {
+    bottom: 9vh;
+    width: calc(100vw - 36px);
+    text-align: center;
+  }
+  }
+
+  .hero {
+    min-height: auto;
+    gap: 22px;
+  }
+
+  .hero-image-frame {
+    width: min(100%, 320px);
+    padding: 10px;
+    justify-self: center;
+  }
+
+  .hero-image {
+    aspect-ratio: 1 / 1.1;
+  }
+
+  .gallery-card img {
+    aspect-ratio: 1 / 1.02;
+  }
+
+  .letter-line {
+    font-size: 1rem;
+    line-height: 1.82;
+  }
+
+  .final-copy {
+    text-align: center;
+  }
+
+  .final-button {
+    justify-self: center;
+    width: min(100%, 320px);
+  }
+}

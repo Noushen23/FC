@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>Calypso | Experiencia Cinematográfica</title>
+  <meta name="description" content="Una experiencia interactiva cinematográfica creada para Calypso.">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/typography.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/utilities.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scene-vignette" aria-hidden="true"></div>
+  <div class="scene-flare" aria-hidden="true"></div>
+  <div class="chapter-transition" id="chapterTransition" aria-hidden="true">
+    <div class="chapter-transition__beam"></div>
+    <div class="chapter-transition__title" id="transitionTitle">Capítulo</div>
+  </div>
+
+  <div class="intro-overlay" id="introOverlay" aria-hidden="true">
+    <div class="intro-copy">
+      <p class="eyebrow">MASTER PROMPT · CALYPSO</p>
+      <h1>Una historia hecha para emocionar.</h1>
+      <p>La pantalla despierta, el universo responde y todo comienza aquí.</p>
+    </div>
+  </div>
+
+  <header class="topbar glass-panel">
+    <div>
+      <p class="eyebrow">Birthday Experience</p>
+      <h2>Calypso</h2>
+    </div>
+    <div class="status-cluster">
+      <div class="status-pill"><span id="liveClock">--:--:--</span></div>
+      <div class="status-pill"><span id="timeSince">0 días</span></div>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Cambiar tema">◐</button>
+    </div>
+  </header>
+
+  <main class="experience" id="experience">
+    <section class="hero panel" id="chapter-1">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Capítulo I · El Universo</p>
+        <h1>El universo se detuvo para celebrar a Calypso.</h1>
+        <p>Una experiencia interactiva, íntima y cinematográfica construida para sentir, no solo mirar.</p>
+        <div class="cta-row">
+          <button class="primary-button" data-scroll-target="#chapter-2" type="button">Empezar el viaje</button>
+        </div>
+      </div>
+      <div class="hero-visual glass-panel reveal delay-1">
+        <div class="orbital-ring"></div>
+        <figure class="hero-image-frame">
+          <img class="hero-image" src="images/ft1.jpg" alt="Recuerdo principal de Calypso" loading="eager">
+        </figure>
+        <div class="hero-badge">❤️ CALYPSO ❤️</div>
+        <p>Una obra interactiva, elegante y viva.</p>
+      </div>
+    </section>
+
+    <section class="chapter panel" id="chapter-2">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo II · La llegada de Calypso</p>
+        <h2>La luz que cambió el ritmo de todo.</h2>
+      </div>
+      <div class="cards-grid">
+        <article class="story-card glass-panel reveal">
+          <h3>Universo</h3>
+          <p>Galaxias, polvo cósmico y una calma inmensa para preparar la llegada.</p>
+        </article>
+        <article class="story-card glass-panel reveal delay-1">
+          <h3>Presencia</h3>
+          <p>Cada detalle está pensado para que la experiencia se sienta dedicada únicamente a ella.</p>
+        </article>
+        <article class="story-card glass-panel reveal delay-2">
+          <h3>Emoción</h3>
+          <p>La historia avanza con transiciones suaves, brillo sutil y un pulso cinematográfico.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter panel" id="chapter-3">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo III · Nuestra historia</p>
+        <h2>Línea del tiempo de recuerdos.</h2>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </section>
+
+    <section class="chapter panel" id="chapter-3b">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Interludio visual</p>
+        <h2>Imágenes para sostener la emoción.</h2>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card glass-panel reveal">
+          <img src="images/ft1.jpg" alt="Recuerdo 1 de Calypso">
+          <figcaption>El universo antes del primer abrazo.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal delay-1">
+          <img src="images/ft2.jpg" alt="Recuerdo 2 de Calypso">
+          <figcaption>Un recuerdo que se queda brillando.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal delay-2">
+          <img src="images/ft3.jpg" alt="Recuerdo 3 de Calypso">
+          <figcaption>Todo lo que todavía nos espera.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal">
+          <img src="images/ft4.jpg" alt="Recuerdo 4 de Calypso">
+          <figcaption>Un instante que se siente eterno.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal delay-1">
+          <img src="images/ft5.jpg" alt="Recuerdo 5 de Calypso">
+          <figcaption>La emoción de volver a mirar.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal delay-2">
+          <img src="images/ft6.jpg" alt="Recuerdo 6 de Calypso">
+          <figcaption>Una escena que no quería terminar.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal">
+          <img src="images/ft7.jpg" alt="Recuerdo 7 de Calypso">
+          <figcaption>Pequeños momentos, grandes memorias.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal delay-1">
+          <img src="images/ft8.jpg" alt="Recuerdo 8 de Calypso">
+          <figcaption>La luz exacta para este recuerdo.</figcaption>
+        </figure>
+        <figure class="gallery-card glass-panel reveal delay-2">
+          <img src="images/ft9.jpg" alt="Recuerdo 9 de Calypso">
+          <figcaption>El cierre perfecto para esta secuencia.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="chapter panel" id="chapter-4">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo IV · La carta</p>
+        <h2>Palabras escritas como si nacieran en ese instante.</h2>
+      </div>
+      <article class="letter glass-panel reveal">
+        <div class="letter-frame">
+          <p class="letter-kicker eyebrow">Una carta para Calypso</p>
+          <div id="letterText" class="letter-text"></div>
+          <div class="letter-signature">
+            <span>Con cariño, siempre</span>
+            <strong>Te quiero hoy, mañana y siempre.</strong>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="chapter panel" id="chapter-5">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo V · Sorpresa</p>
+        <h2>Un botón para despertar la magia.</h2>
+      </div>
+      <div class="surprise-area glass-panel reveal">
+        <button class="primary-button big-button" id="loveButton" type="button">Te Quiero</button>
+        <p>Corazones, brillo, vibración y una pequeña explosión emocional.</p>
+      </div>
+    </section>
+
+    <section class="chapter panel" id="chapter-6">
+      <div class="cinematic-break reveal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo VI · Los recuerdos</p>
+        <h2>Fragmentos brillantes que aún viven en la memoria.</h2>
+      </div>
+      <div class="memory-wall" id="memoryWall"></div>
+    </section>
+
+    <section class="chapter panel" id="chapter-7">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo VII · Nuestros sueños</p>
+        <h2>Lo que imaginamos también forma parte de la historia.</h2>
+      </div>
+      <div class="dream-grid" id="dreamGrid"></div>
+    </section>
+
+    <section class="chapter panel" id="chapter-8">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo VIII · El futuro</p>
+        <h2>Lo que viene también merece ser hermoso.</h2>
+      </div>
+      <div class="futures-grid">
+        <article class="future-card glass-panel reveal">Viajes</article>
+        <article class="future-card glass-panel reveal delay-1">Casa</article>
+        <article class="future-card glass-panel reveal delay-2">Mascotas</article>
+        <article class="future-card glass-panel reveal delay-3">Atardeceres</article>
+      </div>
+    </section>
+
+    <section class="chapter panel" id="chapter-9">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Capítulo IX · La promesa</p>
+        <h2>Un recorrido que termina, pero no la historia.</h2>
+      </div>
+      <div class="promise-panel glass-panel reveal">
+        <p>En cada escena queda una promesa: seguir creando momentos que merezcan ser recordados.</p>
+        <div class="quote-rotator" id="quoteRotator"></div>
+      </div>
+    </section>
+
+    <section class="chapter final-panel panel" id="chapter-10">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Feliz cumpleaños</p>
+        <h2>Gracias por existir, Calypso.</h2>
+      </div>
+      <div class="final-copy glass-panel reveal">
+        <div class="final-halo" aria-hidden="true"></div>
+        <p>Ojalá este viaje sea el primero de muchos. Te quiero hoy, mañana y siempre.</p>
+        <button class="primary-button final-button" data-scroll-target="#chapter-1" type="button">Volver a vivir esta historia</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="effectsLayer" aria-hidden="true"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/surprise.js"></script>
+  <script src="js/accessibility.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+:root {
+  --bg: #06090f;
+  --bg-soft: #11192a;
+  --panel: rgba(15, 20, 33, 0.68);
+  --panel-strong: rgba(24, 31, 46, 0.92);
+  --border: rgba(236, 207, 164, 0.16);
+  --text: #fffaf3;
+  --muted: rgba(255, 250, 243, 0.74);
+  --accent: #d7a56a;
+  --accent-2: #d06b8f;
+  --glow: rgba(215, 165, 106, 0.36);
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --shadow: 0 30px 80px rgba(0, 0, 0, 0.38);
+  --font-display: "Georgia", "Times New Roman", serif;
+  --font-body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --scene-glow: rgba(215, 165, 106, 0.34);
+  --scene-haze: rgba(20, 26, 44, 0.1);
+  --scene-star: 255, 250, 243;
+  --scene-accent: rgba(215, 165, 106, 0.28);
+  --scene-accent-2: rgba(208, 107, 143, 0.22);
+}
+
+body.light {
+  --bg: #fff6ef;
+  --bg-soft: #f8e9da;
+  --panel: rgba(255, 252, 247, 0.8);
+  --panel-strong: rgba(255, 255, 255, 0.94);
+  --border: rgba(94, 60, 42, 0.1);
+  --text: #241720;
+  --muted: rgba(36, 23, 32, 0.72);
+  --accent: #bb7540;
+  --accent-2: #b94f76;
+  --glow: rgba(187, 117, 64, 0.18);
+  --shadow: 0 24px 72px rgba(73, 45, 25, 0.11);
+}
+
+body[data-mood="cosmic"] {
+  --scene-glow: rgba(108, 129, 232, 0.34);
+  --scene-haze: rgba(23, 30, 66, 0.1);
+  --scene-star: 255, 255, 255;
+  --scene-accent: rgba(108, 129, 232, 0.24);
+  --scene-accent-2: rgba(208, 107, 143, 0.18);
+}
+
+body[data-mood="golden-dawn"],
+body[data-mood="bloom"],
+body[data-mood="horizon"],
+body[data-mood="promise"] {
+  --scene-glow: rgba(215, 165, 106, 0.34);
+  --scene-haze: rgba(54, 33, 23, 0.09);
+  --scene-star: 255, 243, 228;
+  --scene-accent: rgba(215, 165, 106, 0.26);
+  --scene-accent-2: rgba(208, 107, 143, 0.2);
+}
+
+body[data-mood="memory-rose"],
+body[data-mood="intimate-letter"] {
+  --scene-glow: rgba(208, 107, 143, 0.3);
+  --scene-haze: rgba(52, 24, 39, 0.1);
+  --scene-star: 255, 236, 243;
+  --scene-accent: rgba(208, 107, 143, 0.24);
+  --scene-accent-2: rgba(215, 165, 106, 0.18);
+}
+
+body[data-mood="memory-gallery"],
+body[data-mood="dream"] {
+  --scene-glow: rgba(170, 143, 244, 0.3);
+  --scene-haze: rgba(31, 23, 59, 0.1);
+  --scene-star: 255, 250, 255;
+  --scene-accent: rgba(170, 143, 244, 0.24);
+  --scene-accent-2: rgba(215, 165, 106, 0.18);
+}
+
+body[data-mood="legacy"],
+body[data-mood="finale"] {
+  --scene-glow: rgba(167, 181, 255, 0.28);
+  --scene-haze: rgba(20, 30, 58, 0.1);
+  --scene-star: 246, 247, 255;
+  --scene-accent: rgba(167, 181, 255, 0.22);
+  --scene-accent-2: rgba(208, 107, 143, 0.22);
+}
